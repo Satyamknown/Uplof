@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uplof | Conversion Systems for Local Service Businesses</title>
+<meta name="description" content="Your website doesn't need more traffic. It needs fewer leaks. Uplof turns the traffic you already have into more calls, bookings, and qualified enquiries.">
+<meta property="og:title" content="Uplof | Your Website Doesn't Need More Traffic">
+<meta property="og:description" content="Conversion audits, landing pages, website redesigns, and tracking systems for local service businesses.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://uplof.me">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+
+<!-- ===== FRAME 01 — HERO ===== -->
+<section class="hero shell" id="top">
+  <nav class="nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-word">uplof</span>
+    </a>
+    <div class="nav-links">
+      <a href="#system">System</a>
+      <a href="#services">Services</a>
+      <a href="#proof">Proof</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-cta" href="#offer">Free Leak Check</a>
+      <div class="nav-arrows">
+        <button class="arrow-btn" data-dir="prev" aria-label="Previous">←</button>
+        <button class="arrow-btn" data-dir="next" aria-label="Next">→</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Conversion systems for local service businesses</p>
+      <h1>Your website doesn't need more traffic.<br><span class="accent-underline">It needs fewer leaks.</span></h1>
+      <p class="lede">Uplof turns the traffic you already have into more calls, bookings, quote requests, and qualified enquiries.</p>
+      <div class="actions">
+        <a class="button primary" href="#offer">Find My Conversion Leaks</a>
+        <a class="button secondary" href="#system">See How We Fix Them ↓</a>
+      </div>
+    </div>
+
+    <div class="pipeline-visual" id="heroViz" aria-hidden="true">
+      <div class="pipeline-label">
+        <span>Visitor flow</span>
+        <strong class="viz-status" id="vizStatus">Finding leaks…</strong>
+      </div>
+      <svg class="viz" viewBox="0 0 520 210" xmlns="http://www.w3.org/2000/svg">
+        <!-- entry counter -->
+        <text class="viz-in" x="28" y="36">100 visitors in</text>
+
+        <!-- main pipe -->
+        <path class="pipe" d="M28 66 H436"/>
+
+        <!-- cracks (leak points) -->
+        <path class="crack" d="M130 70 C132 100 122 126 112 150"/>
+        <path class="crack" d="M250 70 C252 100 242 126 232 150"/>
+        <path class="crack" d="M370 70 C372 100 362 126 352 150"/>
+
+        <!-- leak labels (before) -->
+        <g class="leak-lbl-group">
+          <text class="leak-lbl" x="112" y="176" text-anchor="middle">Unclear message</text>
+          <text class="leak-lbl" x="236" y="176" text-anchor="middle">Weak trust</text>
+          <text class="leak-lbl" x="356" y="176" text-anchor="middle">Form friction</text>
+        </g>
+
+        <!-- outcome labels (after) -->
+        <g class="fix-lbl-group">
+          <text class="fix-lbl f1" x="130" y="176" text-anchor="middle">Message clear</text>
+          <text class="fix-lbl f2" x="250" y="176" text-anchor="middle">Trust upfront</text>
+          <text class="fix-lbl f3" x="370" y="176" text-anchor="middle">Easy to enquire</text>
+        </g>
+
+        <!-- travelling visitors -->
+        <circle class="flow-dot" r="5">
+          <animateMotion dur="5s" repeatCount="indefinite" begin="0s" path="M28 66 H436"/>
+        </circle>
+        <circle class="flow-dot" r="5">
+          <animateMotion dur="5s" repeatCount="indefinite" begin="1.7s" path="M28 66 H436"/>
+        </circle>
+        <circle class="flow-dot" r="5">
+          <animateMotion dur="5s" repeatCount="indefinite" begin="3.4s" path="M28 66 H436"/>
+        </circle>
+        <circle class="flow-dot extra-dot" r="5">
+          <animateMotion dur="5s" repeatCount="indefinite" begin="0.8s" path="M28 66 H436"/>
+        </circle>
+        <circle class="flow-dot extra-dot" r="5">
+          <animateMotion dur="5s" repeatCount="indefinite" begin="2.5s" path="M28 66 H436"/>
+        </circle>
+        <circle class="flow-dot extra-dot" r="5">
+          <animateMotion dur="5s" repeatCount="indefinite" begin="4.2s" path="M28 66 H436"/>
+        </circle>
+
+        <!-- leaking visitors -->
+        <circle class="leak-dot" r="5">
+          <animateMotion dur="3.6s" repeatCount="indefinite" begin="0s" path="M28 66 H130 C132 100 122 126 112 150"/>
+        </circle>
+        <circle class="leak-dot" r="5">
+          <animateMotion dur="4.4s" repeatCount="indefinite" begin="1.4s" path="M28 66 H250 C252 100 242 126 232 150"/>
+        </circle>
+        <circle class="leak-dot" r="5">
+          <animateMotion dur="5.2s" repeatCount="indefinite" begin="2.8s" path="M28 66 H370 C372 100 362 126 352 150"/>
+        </circle>
+
+        <!-- fix checks (appear in fixed state, painted above the dots) -->
+        <g class="patch p1">
+          <circle cx="130" cy="66" r="13"/>
+          <path d="M124 66 l4 4 l8 -8"/>
+        </g>
+        <g class="patch p2">
+          <circle cx="250" cy="66" r="13"/>
+          <path d="M244 66 l4 4 l8 -8"/>
+        </g>
+        <g class="patch p3">
+          <circle cx="370" cy="66" r="13"/>
+          <path d="M364 66 l4 4 l8 -8"/>
+        </g>
+
+        <!-- leads pill -->
+        <g class="lead-pill">
+          <rect x="432" y="40" width="80" height="52" rx="26"/>
+          <text class="lead-num" id="leadNum" x="472" y="64" text-anchor="middle">3</text>
+          <text class="lead-word" x="472" y="80" text-anchor="middle">LEADS</text>
+        </g>
+      </svg>
+      <span class="scanline"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FRAME 02 — CONVERSION SCAN ===== -->
+<section class="scan band" id="system">
+  <div class="heading">
+    <p class="eyebrow">Diagnostic 01</p>
+    <h2>People are visiting.<br>They're just not taking the next step.</h2>
+  </div>
+
+  <div class="scan-layout">
+    <div class="scan-grid-wrap">
+      <div class="scan-counter">
+        <strong id="scanCount">100</strong>
+        <span>visitors remaining</span>
+      </div>
+      <div class="dot-grid" id="dotGrid" aria-hidden="true"></div>
+    </div>
+
+    <div class="scan-problems">
+      <article class="scan-item" data-drop="16">
+        <span class="scan-num">01</span>
+        <h3>They don't understand the offer</h3>
+        <p>Your headline sounds professional, but it doesn't explain why someone should choose you.</p>
+      </article>
+      <article class="scan-item" data-drop="14">
+        <span class="scan-num">02</span>
+        <h3>They don't trust you yet</h3>
+        <p>Reviews, proof, credentials, and real outcomes appear too late — or not at all.</p>
+      </article>
+      <article class="scan-item" data-drop="18">
+        <span class="scan-num">03</span>
+        <h3>They don't know what to do next</h3>
+        <p>The CTA is vague, inconsistent, or buried below sections that nobody reads.</p>
+      </article>
+      <article class="scan-item" data-drop="15">
+        <span class="scan-num">04</span>
+        <h3>Enquiring feels like work</h3>
+        <p>Long forms and unnecessary questions create friction before the conversation begins.</p>
+      </article>
+      <article class="scan-item" data-drop="17">
+        <span class="scan-num">05</span>
+        <h3>Mobile visitors get the worst version</h3>
+        <p>Tiny buttons, broken hierarchy, and poor spacing quietly lose high-intent leads.</p>
+      </article>
+      <article class="scan-item" data-drop="17">
+        <span class="scan-num">06</span>
+        <h3>Nobody knows where leads come from</h3>
+        <p>Calls, form submissions, quote requests, and booking clicks aren't tracked properly.</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="scan-result">
+    <p><strong>100 visitors entered. Only 3 became enquiries.</strong><br>The traffic wasn't the problem.</p>
+    <p class="micro">Numbers are illustrative pending your own analytics.</p>
+  </div>
+</section>
+
+<!-- ===== FRAME 03 — CONVERSION PUZZLE ===== -->
+<section class="puzzle band-dark" id="puzzle">
+  <div class="heading">
+    <p class="eyebrow">Diagnostic 02</p>
+    <h2>We don't decorate the website.<br>We rebuild the decision journey.</h2>
+  </div>
+
+  <div class="puzzle-pieces">
+    <article class="piece" data-piece="1"><span class="piece-num">01</span><h3>Audit</h3><p>Find where attention, trust, and intent are being lost.</p></article>
+    <article class="piece" data-piece="2"><span class="piece-num">02</span><h3>Strategy</h3><p>Prioritise the changes most likely to improve lead flow.</p></article>
+    <article class="piece" data-piece="3"><span class="piece-num">03</span><h3>Design</h3><p>Create a clearer journey from first impression to action.</p></article>
+    <article class="piece" data-piece="4"><span class="piece-num">04</span><h3>Build</h3><p>Turn the strategy into a fast, responsive experience.</p></article>
+    <article class="piece" data-piece="5"><span class="piece-num">05</span><h3>Track</h3><p>Make calls, forms, bookings, and quote requests visible.</p></article>
+    <article class="piece" data-piece="6"><span class="piece-num">06</span><h3>Improve</h3><p>Use real behaviour to keep tightening the experience.</p></article>
+  </div>
+
+  <div class="transform-strip">
+    <span>Traffic</span><i>→</i><span>Clarity</span><i>→</i><span>Trust</span><i>→</i><span>Action</span><i>→</i><span class="accent">Tracked Lead</span>
+  </div>
+</section>
+
+<!-- ===== FRAME 04 — SERVICES (BRANCHING PATH) ===== -->
+<section class="services shell" id="services">
+  <div class="heading">
+    <p class="eyebrow">Apply the system</p>
+    <h2>Choose how deep the fix needs to go.</h2>
+  </div>
+
+  <div class="path">
+    <article class="path-item align-left">
+      <div class="path-node">01</div>
+      <div class="path-card">
+        <p class="path-kicker">Find the leaks</p>
+        <h3>CRO Website Audit</h3>
+        <p class="path-desc">For businesses that know something is underperforming but don't know exactly what.</p>
+        <ul><li>Messaging clarity</li><li>CTA placement</li><li>Trust signals</li><li>Mobile UX</li><li>Form friction</li><li>Lead-flow gaps</li></ul>
+        <a class="path-cta" href="#offer">Audit My Website →</a>
+      </div>
+    </article>
+
+    <article class="path-item align-right">
+      <div class="path-node">02</div>
+      <div class="path-card">
+        <p class="path-kicker">Fix one high-intent journey</p>
+        <h3>High-Converting Landing Page</h3>
+        <p class="path-desc">For paid campaigns, local services, seasonal offers, or one important conversion goal.</p>
+        <ul><li>Offer positioning</li><li>Conversion copy</li><li>Review placement</li><li>Lead-capture forms</li><li>FAQ structure</li><li>Tracking-ready layout</li></ul>
+        <a class="path-cta" href="#offer">Build My Landing Page →</a>
+      </div>
+    </article>
+
+    <article class="path-item align-left">
+      <div class="path-node">03</div>
+      <div class="path-card">
+        <p class="path-kicker">Rebuild the complete experience</p>
+        <h3>Website Redesign</h3>
+        <p class="path-desc">For outdated or unclear websites that need a stronger conversion foundation.</p>
+        <ul><li>Homepage clarity</li><li>Service-page structure</li><li>Visual hierarchy</li><li>Local credibility</li><li>Contact flow</li><li>Mobile responsiveness</li></ul>
+        <a class="path-cta" href="#offer">Redesign My Website →</a>
+      </div>
+    </article>
+
+    <article class="path-item align-right">
+      <div class="path-node">04</div>
+      <div class="path-card">
+        <p class="path-kicker">Make every lead visible</p>
+        <h3>Tracking &amp; Lead Flow</h3>
+        <p class="path-desc">For businesses that receive enquiries but can't reliably connect them to pages, campaigns, or traffic sources.</p>
+        <ul><li>GA4 and GTM</li><li>Form tracking</li><li>Call-click events</li><li>Thank-you pages</li><li>CRM handoff basics</li><li>Lead-source visibility</li></ul>
+        <a class="path-cta" href="#offer">Fix My Tracking →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== FRAME 05 — PROOF ===== -->
+<section class="proof band" id="proof">
+  <div class="heading">
+    <p class="eyebrow">Proof</p>
+    <h2>Different businesses.<br>The same conversion leaks.</h2>
+  </div>
+
+  <div class="stories">
+    <article class="story">
+      <p class="story-tag">Home services</p>
+      <p><strong>Problem —</strong> Visitors reached the service page but couldn't quickly understand the offer or request a quote.</p>
+      <p><strong>What changed —</strong> Clearer service positioning, reviews before the form, a mobile sticky CTA, and a shorter quote journey.</p>
+      <p class="story-result">Result: <span>[Insert verified quote-request or conversion result]</span></p>
+    </article>
+    <article class="story">
+      <p class="story-tag">Local clinic</p>
+      <p><strong>Problem —</strong> Multiple treatments competed for attention and the booking action appeared too late.</p>
+      <p><strong>What changed —</strong> Treatment-specific landing pages, stronger trust signals, clearer booking paths, and tracked appointment clicks.</p>
+      <p class="story-result">Result: <span>[Insert verified booking result]</span></p>
+    </article>
+    <article class="story">
+      <p class="story-tag">Interior design</p>
+      <p><strong>Problem —</strong> The website looked beautiful but behaved like a portfolio instead of a lead-generation experience.</p>
+      <p><strong>What changed —</strong> Outcome-led messaging, a visible process, stronger project proof, and a better-qualified enquiry form.</p>
+      <p class="story-result">Result: <span>[Insert verified enquiry result]</span></p>
+    </article>
+  </div>
+
+  <div class="ba-slider" id="baSlider">
+    <div class="ba-labels"><span>Before</span><span>After</span></div>
+    <div class="ba-compare">
+      <div class="ba-layer ba-before-layer">
+        <div class="ba-row"><span>Generic headline</span></div>
+        <div class="ba-row"><span>Differentiation is missing</span></div>
+        <div class="ba-row"><span>CTA is buried</span></div>
+        <div class="ba-row"><span>Reviews appear too late</span></div>
+        <div class="ba-row"><span>Form asks too much</span></div>
+        <div class="ba-row"><span>Leads are invisible</span></div>
+      </div>
+      <div class="ba-layer ba-after-layer" id="baAfterLayer">
+        <div class="ba-row"><span>Offer is clear in seconds</span></div>
+        <div class="ba-row"><span>Visitors know why to choose the business</span></div>
+        <div class="ba-row"><span>CTAs appear at decision points</span></div>
+        <div class="ba-row"><span>Trust supports the buying journey</span></div>
+        <div class="ba-row"><span>Enquiry feels easier</span></div>
+        <div class="ba-row"><span>Important actions are tracked</span></div>
+      </div>
+      <div class="ba-divider" id="baDivider"><span class="ba-handle">⇔</span></div>
+    </div>
+    <input type="range" min="0" max="100" value="50" id="baRange" class="ba-range" aria-label="Drag to compare before and after">
+  </div>
+</section>
+
+<!-- ===== FRAME 06 — INDUSTRY MARQUEE ===== -->
+<section class="industries">
+  <div class="heading shell-narrow">
+    <p class="eyebrow">Who it's built for</p>
+    <h2>Built for businesses where every enquiry matters.</h2>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Roofing &amp; Renovation</span><span>Interior Design</span><span>Real Estate</span><span>Clinics &amp; Dental</span><span>Legal Services</span><span>Consulting</span><span>B2B Services</span><span>Home Services</span>
+      <span>Roofing &amp; Renovation</span><span>Interior Design</span><span>Real Estate</span><span>Clinics &amp; Dental</span><span>Legal Services</span><span>Consulting</span><span>B2B Services</span><span>Home Services</span>
+    </div>
+  </div>
+  <p class="industries-note">Not e-commerce. Not SaaS.<br>Websites where one serious enquiry can become a valuable client.</p>
+</section>
+
+<!-- ===== FRAME 07 — FAQ ===== -->
+<section class="faq band" id="faq">
+  <div class="heading">
+    <p class="eyebrow">FAQ</p>
+    <h2>Before you hand us your website…</h2>
+  </div>
+  <div class="faq-list">
+    <details name="faq" open>
+      <summary><span class="faq-num">01</span>Do I need a complete website redesign?</summary>
+      <p>Not necessarily. We begin by identifying where the biggest conversion problems are. Sometimes the right answer is a focused landing page or a handful of priority fixes — not a complete rebuild.</p>
+    </details>
+    <details name="faq">
+      <summary><span class="faq-num">02</span>What can realistically be completed in 30 days?</summary>
+      <p>A conversion audit, strategy, priority-page improvements, a campaign landing page, and the essential tracking foundation can usually fit into the 30-day sprint, depending on scope.</p>
+    </details>
+    <details name="faq">
+      <summary><span class="faq-num">03</span>What is included in the 60-day option?</summary>
+      <p>The 60-day track is designed for deeper website work: page architecture, conversion copy, design, responsive build or handoff, lead-flow improvements, and tracking.</p>
+    </details>
+    <details name="faq">
+      <summary><span class="faq-num">04</span>Can you work with our current website?</summary>
+      <p>In many cases, yes. We first assess the existing platform, structure, content, and technical limitations before recommending whether to improve or rebuild it.</p>
+    </details>
+    <details name="faq">
+      <summary><span class="faq-num">05</span>Do you also run advertising campaigns?</summary>
+      <p>Uplof focuses on fixing the conversion layer first. Sending more paid traffic to an unclear or untrusted website usually makes the leak more expensive.</p>
+    </details>
+    <details name="faq">
+      <summary><span class="faq-num">06</span>How do we measure whether the work is successful?</summary>
+      <p>Through meaningful actions: calls, quote requests, form submissions, booking clicks, and qualified enquiries — not aesthetics alone.</p>
+    </details>
+    <details name="faq">
+      <summary><span class="faq-num">07</span>Will you guarantee a specific number of leads?</summary>
+      <p>No responsible conversion partner can guarantee demand or traffic. What we can do is remove avoidable friction, improve the decision journey, and make performance measurable.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ===== FRAME 08 — FINAL OFFER ===== -->
+<section class="offer" id="offer">
+  <div class="offer-head shell">
+    <p class="eyebrow">The offer</p>
+    <h2>Stop paying for traffic your website isn't ready to convert.</h2>
+    <p class="lede">Choose the depth of the transformation. Clear scope, fixed timeline, and a website built around measurable lead actions.</p>
+  </div>
+
+  <div class="offer-split">
+    <article class="offer-card">
+      <p class="offer-kicker">30-Day Conversion Sprint</p>
+      <p class="offer-desc">Best when the website has potential but the message, page flow, offer, or lead capture needs focused intervention.</p>
+      <ul>
+        <li>Conversion audit</li>
+        <li>Priority strategy</li>
+        <li>One high-intent landing page or priority-page redesign</li>
+        <li>CTA, trust, and form improvements</li>
+        <li>Mobile optimisation</li>
+        <li>Tracking foundation</li>
+      </ul>
+      <a class="button secondary offer-btn" href="mailto:hello@uplof.me?subject=30-Day%20Conversion%20Sprint">Fix My Biggest Leaks in 30 Days</a>
+    </article>
+
+    <article class="offer-card offer-card-dark">
+      <p class="offer-kicker">60-Day Conversion Rebuild</p>
+      <p class="offer-desc">Best when the entire website needs to become a clearer, more trusted lead-generation system.</p>
+      <ul>
+        <li>Full conversion strategy</li>
+        <li>Page architecture</li>
+        <li>Conversion copy</li>
+        <li>Website redesign</li>
+        <li>Responsive build or developer handoff</li>
+        <li>Tracking and lead-flow setup</li>
+        <li>Post-launch improvement plan</li>
+      </ul>
+      <a class="button primary offer-btn" href="mailto:hello@uplof.me?subject=60-Day%20Conversion%20Rebuild">Rebuild My Conversion System in 60 Days</a>
+    </article>
+  </div>
+
+  <div class="risk-reversal shell-narrow">
+    <h3>Get a free Conversion Leak Check before committing.</h3>
+    <p>We'll identify three meaningful points of friction on your current website. If we can't find anything worth fixing, you shouldn't hire us.</p>
+    <a class="button primary" href="#top">Get My Free Leak Check</a>
+    <p class="micro">No vague retainers. No unnecessary redesign. No "make the logo bigger" theatre.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-word">uplof</span>
+  </a>
+  <p>Conversion systems for local service businesses — audits, landing pages, redesigns, and tracking.</p>
+  <div class="footer-links">
+    <a href="#services">Services</a>
+    <a href="#system">System</a>
+    <a href="#faq">FAQ</a>
+    <a href="mailto:hello@uplof.me">hello@uplof.me</a>
+  </div>
+</footer>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
